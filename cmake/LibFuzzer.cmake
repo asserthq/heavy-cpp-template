@@ -1,4 +1,4 @@
-function(myproject_check_libfuzzer_support var_name)
+function(modern_cpp_template_check_libfuzzer_support var_name)
   set(LibFuzzerTestSource
       "
 #include <cstdint>
